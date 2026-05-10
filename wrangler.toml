@@ -1,0 +1,27 @@
+name = "vlogmagic"
+main = "src/index.ts"
+compatibility_date = "2024-11-12"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "vlogmagic-assets"
+preview_bucket_name = "vlogmagic-assets-preview"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vlogmagic-db"
+database_id = "" # 请在此处填入您自己的 D1 database_id
+
+[[workflows]]
+name = "vlogmagic-workflow"
+binding = "VLOGMAGIC_WORKFLOW"
+class_name = "VlogMagicWorkflow"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallback = false

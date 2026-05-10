@@ -1,0 +1,26 @@
+{
+  "name": "vlogmagic",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "init:d1": "wrangler d1 create vlogmagic-db",
+    "init:d1:local": "wrangler d1 execute vlogmagic-db --local --file=./schema.sql",
+    "init:d1:remote": "wrangler d1 execute vlogmagic-db --remote --file=./schema.sql",
+    "init:r2": "wrangler r2 bucket create vlogmagic-assets && wrangler r2 bucket create vlogmagic-assets-preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "hono": "^4.12.16"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260502.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.87.0"
+  }
+}
